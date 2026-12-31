@@ -25,6 +25,7 @@ Two 4 Ω resistors on a 12 V source:
 - Reciprocal sum for parallel resistance
 - IF to leave unused resistors blank
 - Ohm's law (I = V / R)
+- IFERROR wrapper to make table look polished
 
 ## Electrical concepts
 
